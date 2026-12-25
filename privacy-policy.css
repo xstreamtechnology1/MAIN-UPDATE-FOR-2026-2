@@ -1,0 +1,211 @@
+body {
+    margin: 0;
+    background: #f4f7fb;
+    color: #243247;
+    font-family: Arial, sans-serif;
+    line-height: 1.65;
+}
+
+.privacy-site-header .logo-and-name {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    margin: 1rem 0;
+}
+
+.privacy-site-header .logo {
+    display: block;
+    width: 76px;
+    height: 76px;
+    margin: 0;
+}
+
+.privacy-site-header h1 {
+    margin: 0;
+    font-size: clamp(1.2rem, 3vw, 1.8rem);
+}
+
+.privacy-site-header nav ul {
+    flex-wrap: wrap;
+    gap: 0.5rem 0.75rem;
+    padding: 0;
+}
+
+.privacy-site-header nav ul li a {
+    display: inline-block;
+}
+
+.policy-main {
+    padding: clamp(2rem, 6vw, 4.5rem) 1rem;
+}
+
+.policy-shell {
+    width: min(100%, 900px);
+    margin: 0 auto;
+}
+
+.policy-heading {
+    margin-bottom: 1.5rem;
+    padding: clamp(1.5rem, 5vw, 3rem);
+    border-radius: 14px;
+    background: #003366;
+    color: #fff;
+}
+
+.policy-eyebrow {
+    margin: 0 0 0.4rem;
+    color: #ffd700;
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.policy-heading h2 {
+    margin: 0;
+    color: #fff;
+    font-size: clamp(2rem, 5vw, 3rem);
+    line-height: 1.2;
+}
+
+.policy-effective-date {
+    margin: 0.8rem 0 0;
+    color: #e8eef6;
+    font-size: 1rem;
+}
+
+.policy-content {
+    padding: clamp(1.25rem, 5vw, 3rem);
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 8px 28px rgba(18, 48, 75, 0.08);
+}
+
+.policy-content .policy-intro {
+    margin-top: 0;
+    color: #34445a;
+    font-size: 1.1rem;
+}
+
+.policy-content section {
+    padding: 1.3rem 0;
+    border-top: 1px solid #e5eaf0;
+}
+
+.policy-content h3 {
+    margin: 0 0 0.55rem;
+    color: #003366;
+    font-size: 1.25rem;
+    line-height: 1.35;
+}
+
+.policy-content p,
+.policy-content li {
+    font-size: 1rem;
+}
+
+.policy-content p {
+    margin: 0.55rem 0;
+}
+
+.policy-content ul {
+    margin: 0.6rem 0 0;
+    padding-left: 1.4rem;
+    list-style: disc;
+}
+
+.policy-content li {
+    margin: 0.45rem 0;
+    padding-left: 0.2rem;
+}
+
+.policy-content a {
+    color: #004b87;
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+}
+
+.policy-content a:hover {
+    color: #003366;
+}
+
+.policy-content a:focus-visible,
+.privacy-site-header a:focus-visible,
+.footer-links a:focus-visible,
+.footer-socials a:focus-visible {
+    outline: 3px solid #ffd700;
+    outline-offset: 3px;
+}
+
+.policy-content .policy-contact {
+    padding-bottom: 0;
+}
+
+#footer-section {
+    margin-top: 0;
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.footer-links a {
+    margin: 0 0.4rem;
+}
+
+@media (max-width: 768px) {
+    .privacy-site-header .social-icons {
+        position: static;
+        display: flex;
+        justify-content: center;
+        margin-top: 0.25rem;
+    }
+
+    .privacy-site-header .logo-and-name {
+        flex-direction: column;
+        gap: 0.5rem;
+        margin: 0.75rem 0;
+    }
+
+    .privacy-site-header nav ul {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.25rem;
+        margin-top: 0.75rem;
+    }
+
+    .privacy-site-header nav ul li a {
+        width: 100%;
+        padding: 0.55rem;
+    }
+
+    .policy-main {
+        padding-right: 0.75rem;
+        padding-left: 0.75rem;
+    }
+
+    .policy-content .policy-intro {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .privacy-site-header {
+        padding: 0.75rem;
+    }
+
+    .policy-heading,
+    .policy-content {
+        border-radius: 10px;
+    }
+
+    .footer-links {
+        flex-direction: column;
+        align-items: center;
+    }
+}
